@@ -1,4 +1,4 @@
-# Hello World — DevOps Monitoring Solution
+# Скрипт мониторинга — DevOps Solution
 
 Старался приблизить максимально к production решению скпирта мониторинга для веб-приложения на FastAPI.  
 Реализовал все требования указанные ТЗ: автоматическая установка/обновление, перезапуск при падении, логирование, автозагрузка.
@@ -34,8 +34,8 @@
 
 ### Установка
 ```bash
-git clone <repo>
-cd hello-world
+git clone https://github.com/ArtemSimon/vk_test.git
+cd vk_test
 chmod +x automation.sh
 ./automation.sh
 ```
@@ -43,5 +43,5 @@ chmod +x automation.sh
 ## Просмотр логов:
 
 ```
-tail -f /var/log/monitoring.log
+tail -f /var/log/monitor.log
 ```
