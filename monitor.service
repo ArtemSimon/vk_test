@@ -1,0 +1,16 @@
+[Unit]
+Description=Hello World App Monitor
+After=hello-world-app.service network.target
+Requires=hello-world-app.service 
+
+[Service]
+Type=simple
+User=root
+EnvironmentFile=/etc/default/monitor_config.env
+WorkingDirectory=/opt/hello-world
+ExecStart=/bin/bash /opt/hello-world/monitor.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target  

@@ -1,0 +1,16 @@
+[Unit]
+Description=Hello World App 
+After=network.target
+Wants=monitor.service
+
+
+[Service]
+Type=simple 
+User=root 
+WorkingDirectory=/opt/hello-world  # путь к проекту
+ExecStart=/usr/bin/env uvicorn app:app --port 8080
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
