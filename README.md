@@ -36,7 +36,7 @@
 ```bash
 git clone <repo>
 cd hello-world
-chmod +x deploy.sh
+chmod +x automation.sh
 ./automation.sh
 ```
 
